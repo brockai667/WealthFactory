@@ -53,7 +53,13 @@
     "DEREK": "s2-part-04-derek"
    },
    "key": "104",
-   "hour": 18
+   "hour": 18,
+   "winner": "MOM",
+   "counts": {
+    "MOM": 0,
+    "DEREK": 0
+   },
+   "done": "2026-12-27T08:57:29+00:00"
   }
  ]
 }
