@@ -40,6 +40,20 @@
     "WATCH": 0
    },
    "done": "2026-11-15T16:18:00+00:00"
+  },
+  {
+   "date": "2026-12-27",
+   "vote_part": 3,
+   "options": [
+    "MOM",
+    "DEREK"
+   ],
+   "tags": {
+    "MOM": "s2-part-04-mom",
+    "DEREK": "s2-part-04-derek"
+   },
+   "key": "104",
+   "hour": 18
   }
  ]
 }
